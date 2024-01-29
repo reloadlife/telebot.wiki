@@ -1,1 +1,1 @@
-- [@ReloadLife](https://t.me/reloadlife)
+Telegram: [@ReloadLife](https://t.me/reloadlife)
