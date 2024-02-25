@@ -22,24 +22,25 @@ type Animation struct {
 	Duration     int
 	Thumbnail    *PhotoSize
 	FileName     string
-	MimeType     string
-	FileSize     int64
+	MIME         string
+	Size         int64
 }
+
 ```
 
 ### Fields
 
-| Field          | Type                     | Description                                                                                                                            |
-|----------------|--------------------------|----------------------------------------------------------------------------------------------------------------------------------------|
-| `FileID`       | `string`                 | The identifier for this file, used for downloading or reusing the file.                                                                |
-| `FileUniqueID` | `string`                 | The unique identifier for this file, supposed to be the same over time and for different bots. Cannot be used to download or reuse.    |
-| `Width`        | `int`                    | The video width as defined by the sender.                                                                                              |
-| `Height`       | `int`                    | The video height as defined by the sender.                                                                                             |
-| `Duration`     | `int`                    | The duration of the video in seconds as defined by the sender.                                                                         |
-| `Thumbnail`    | *[PhotoSize](/PhotoSize) | The [Animation Thumbnail](https://core.telegram.org/bots/api#photosize) as defined by the sender (optional).                           |
-| `FileName`     | `string`                 | The original animation filename as defined by the sender (optional).                                                                   |
-| `MimeType`     | `string`                 | The MIME type of the file as defined by the sender (optional).                                                                         |
-| `FileSize`     | `int64`                  | The file size in bytes. It can be bigger than 2^31, and some programming languages may have difficulty/silent defects interpreting it. |
+| Field          | Type                     | Description                                                                                                                         |
+|----------------|--------------------------|-------------------------------------------------------------------------------------------------------------------------------------|
+| `FileID`       | `string`                 | The identifier for this file, used for downloading or reusing the file.                                                             |
+| `FileUniqueID` | `string`                 | The unique identifier for this file, supposed to be the same over time and for different bots. Cannot be used to download or reuse. |
+| `Width`        | `int`                    | The video width as defined by the sender.                                                                                           |
+| `Height`       | `int`                    | The video height as defined by the sender.                                                                                          |
+| `Duration`     | `int`                    | The duration of the video in seconds as defined by the sender.                                                                      |
+| `Thumbnail`    | *[PhotoSize](/PhotoSize) | The [Animation Thumbnail](https://core.telegram.org/bots/api#photosize) as defined by the sender.                                   |
+| `FileName`     | `string`                 | The original animation filename as defined by the sender.                                                                           |
+| `MIME`         | `string`                 | The MIME type of the file as defined by the sender.                                                                                 |
+| `Size`         | `int64`                  | The file size in bytes.                                                                                                             |
 
 ## Functions
 
